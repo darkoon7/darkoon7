@@ -1,44 +1,59 @@
-<h1 align="center">Hi, I'm darkoon7 👋</h1>
-<h3 align="center">AI & Computer Vision Developer — building real-time detection systems end to end</h3>
+<h1 align="center">Hi, I'm Brahim Halali 👋</h1>
+<h3 align="center">AI & Data Analysis Student · Computer Vision · Machine Learning</h3>
+<p align="center">📍 Casablanca, Morocco</p>
+<p align="center">
+  <a href="mailto:brahimoxhalali@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
 ### 🧠 About me
 
-- 🔭 I build **computer vision** applications: from training custom **YOLO** models to serving them through **APIs** and dashboards.
-- 🚦 Currently working on **TRAFFIQ**, an AI system that detects vehicles in real time and adapts traffic-light timing to traffic density.
-- 🌱 Learning more about model deployment, real-time streaming, and full-stack ML products.
-- 🤝 Open to collaborating on AI, computer vision, and smart-city projects.
+- 🎓 Studying **AI & Data Analysis** at **Cité des Métiers et des Compétences (CMC) Casablanca-Settat** (2025 – 2027).
+- 📊 I turn raw data into structured insights through rigorous **cleaning, exploratory analysis, and predictive modeling**.
+- 🔭 I build **computer vision** systems with **YOLO**, from training custom models to serving them through APIs.
+- 🎯 Looking for an opportunity to apply my analytical problem-solving skills to real business challenges.
+- 🌍 I speak **English, French, and Arabic**.
 
-### 🛠️ Tech stack
+### 🛠️ Skills
 
-**AI / ML**
+**Data Analysis & ML**
 <br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv8">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn">
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 
-**Backend & Web**
+**Computer Vision & Deep Learning**
+<br>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" alt="YOLOv8">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+
+**Data & BI**
+<br>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+
+**Backend & Tools**
 <br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
-
-**Tools**
-<br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
 
 ### 🚀 Featured project
 
 <table>
   <tr>
     <td width="60%">
-      <h4><a href="https://github.com/darkoon7/traffic-detection-yolov8">🚦 TRAFFIQ: AI Traffic Detection</a></h4>
-      <p>Real-time vehicle detection with a custom-trained <b>YOLOv8</b> model, plus a smart traffic-light controller that adapts green-light time to live traffic density.</p>
+      <h4><a href="https://github.com/darkoon7/traffic-detection-yolov8">🚦 Smart Traffic Management System</a></h4>
+      <p>Intelligent urban traffic system that detects vehicle types with a custom-trained <b>YOLOv8</b> model and adapts traffic-light timing to reduce congestion at red lights.</p>
       <ul>
         <li><b>95.1% mAP50</b> · 93.1% precision · 92.0% recall</li>
         <li>FastAPI backend with REST + WebSocket live inference</li>
@@ -46,10 +61,15 @@
       </ul>
     </td>
     <td width="40%">
-      <img src="https://raw.githubusercontent.com/darkoon7/traffic-detection-yolov8/main/docs/demo_detection.jpg" alt="TRAFFIQ demo" width="100%">
+      <img src="https://raw.githubusercontent.com/darkoon7/traffic-detection-yolov8/main/docs/demo_detection.jpg" alt="Smart traffic demo" width="100%">
     </td>
   </tr>
 </table>
+
+### 🧩 Other projects
+
+- ♻️ **Smart Bin: Waste Sorting System.** Detects and classifies waste with **YOLO**, then drives a motor to route each item to its dedicated compartment.
+- ⚙️ **Automation & Machine Learning.** Automated data cleaning and processing pipelines, plus a comparative analysis that recommends the best-performing **decision-tree model** for a given dataset.
 
 ---
 
