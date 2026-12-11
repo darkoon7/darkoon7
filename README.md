@@ -2,6 +2,7 @@
 <h3 align="center">AI & Data Analysis Student · Computer Vision · Machine Learning</h3>
 <p align="center">📍 Casablanca, Morocco</p>
 <p align="center">
+  <a href="https://darkoon7.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:brahimoxhalali@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
