@@ -72,6 +72,14 @@
 - ♻️ **Smart Bin: Waste Sorting System.** Detects and classifies waste with **YOLO**, then drives a motor to route each item to its dedicated compartment.
 - ⚙️ **Automation & Machine Learning.** Automated data cleaning and processing pipelines, plus a comparative analysis that recommends the best-performing **decision-tree model** for a given dataset.
 
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkoon7/darkoon7/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darkoon7/darkoon7/output/github-snake.svg">
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/darkoon7/darkoon7/output/github-snake.svg">
+</picture>
+
 ---
 
 <p align="center"><i>Thanks for visiting! ⭐ Star a repo if you find it useful.</i></p>
