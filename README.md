@@ -69,7 +69,7 @@
 
 ### 🧩 Other projects
 
-- ♻️ **Smart Bin: Waste Sorting System.** Detects and classifies waste with **YOLO**, then drives a motor to route each item to its dedicated compartment.
+- ♻️ **[SmartWaste AI: a bin that sorts itself](https://darkoon7.github.io/portfolio/#smartwaste).** A camera and a **YOLO** classifier name each piece of waste, then a turning, tilting platform drops it into one of 4 bins (plastic, paper/cardboard, metal, other). **86.4% accuracy** on 2,018 test images, 12.7 ms per image on CPU. FastAPI + WebSocket backend, ESP32-CAM and servos, React dashboard with a three.js digital twin. Team prototype; ▶️ watch the film on my portfolio.
 - ⚙️ **Automation & Machine Learning.** Automated data cleaning and processing pipelines, plus a comparative analysis that recommends the best-performing **decision-tree model** for a given dataset.
 
 ### 🐍 Contributions
