@@ -67,14 +67,14 @@
   </tr>
   <tr>
     <td width="60%">
-      <h4><a href="https://darkoon7.github.io/portfolio/#smartwaste">♻️ SmartWaste AI: a bin that sorts itself</a></h4>
+      <h4><a href="https://github.com/darkoon7/SmartWaste-AI">♻️ SmartWaste AI: a bin that sorts itself</a></h4>
       <p>A camera and a <b>YOLO</b> classifier name each piece of waste, then a platform turns toward the right bin and tilts to drop it: plastic, paper/cardboard, metal, or other.</p>
       <ul>
         <li><b>86.4% accuracy</b> · 0.864 F1 macro on 2,018 test images · 12.7 ms per image on CPU</li>
         <li>FastAPI + WebSocket backend, ESP32-CAM camera and ESP32 servos</li>
         <li>React dashboard with a three.js digital twin of the machine</li>
       </ul>
-      <p>▶️ <a href="https://darkoon7.github.io/portfolio/#smartwaste">Watch the film</a> · Team prototype, code in a private repository</p>
+      <p>▶️ <a href="https://darkoon7.github.io/portfolio/#smartwaste">Watch the film</a> · Team prototype with <a href="https://github.com/MouhcineAkerz">Mouhcine Akerz</a></p>
     </td>
     <td width="40%" align="center">
       <a href="https://darkoon7.github.io/portfolio/#smartwaste"><img src="assets/smartwaste.jpg" alt="SmartWaste AI machine: a bottle drops onto the sorting platform" width="70%"></a>
