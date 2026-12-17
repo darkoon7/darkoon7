@@ -62,7 +62,8 @@
       </ul>
     </td>
     <td width="40%">
-      <img src="https://raw.githubusercontent.com/darkoon7/traffic-detection-yolov8/main/docs/demo_detection.jpg" alt="Smart traffic demo" width="100%">
+      <img src="assets/traffiq-dashboard.jpg" alt="TRAFFIQ dashboard with live detection stats and a 4-way intersection" width="100%">
+      <img src="https://raw.githubusercontent.com/darkoon7/traffic-detection-yolov8/main/docs/demo_detection.jpg" alt="TRAFFIQ detecting 22 vehicles on a busy street" width="100%">
     </td>
   </tr>
   <tr>
