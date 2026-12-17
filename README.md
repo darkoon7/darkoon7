@@ -53,12 +53,12 @@
 <table>
   <tr>
     <td width="60%">
-      <h4><a href="https://github.com/darkoon7/traffic-detection-yolov8">🚦 Smart Traffic Management System</a></h4>
-      <p>Intelligent urban traffic system that detects vehicle types with a custom-trained <b>YOLOv8</b> model and adapts traffic-light timing to reduce congestion at red lights.</p>
+      <h4><a href="https://github.com/darkoon7/traffic-detection-yolov8">🚦 TRAFFIQ · Smart Traffic Management</a></h4>
+      <p>Intelligent urban traffic system that detects vehicles with a <b>YOLOv8</b> model trained on 10,575 COCO + VisDrone images and adapts traffic-light timing to live density.</p>
       <ul>
-        <li><b>95.1% mAP50</b> · 93.1% precision · 92.0% recall</li>
-        <li>FastAPI backend with REST + WebSocket live inference</li>
-        <li>Works on images, video, and webcam streams</li>
+        <li><b>76% better than stock YOLOv8s</b> on traffic scenes (mAP50 0.539 vs 0.306)</li>
+        <li>FastAPI + WebSocket backend and a React dashboard with a 4-way intersection</li>
+        <li>Works on any camera: images, video and webcam · 32 automated tests</li>
       </ul>
     </td>
     <td width="40%">
